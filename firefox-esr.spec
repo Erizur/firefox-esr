@@ -5,7 +5,7 @@
 %global             debug_package %{nil}
 
 Name:               firefox-esr
-Version:            153.8.0esr
+Version:            153.9.0esr
 Release:            1%{?dist}
 Summary:            Firefox ESR Web browser
 
